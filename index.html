@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brand Playground · CIC · CICONIX · LUMINAR</title>
+    <link rel="stylesheet" href="src/styles/base.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/theme-cards.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <div class="logo-mark">BP</div>
+        <div class="page__title-group">
+          <h1 class="page__title">Brand Playground</h1>
+          <p class="page__subtitle">CIC · CICONIX · LUMINAR</p>
+        </div>
+      </header>
+
+      <main class="page__main">
+        <section class="intro">
+          <h2 class="intro__title">Three names. Infinite vibes.</h2>
+          <p class="intro__text">
+            This is a tiny design playground that explores three fictional brands.
+            Click a card to switch the active mood and see a short description.
+          </p>
+        </section>
+
+        <section class="grid">
+          <article class="brand-card" data-brand="cic">
+            <h3 class="brand-card__name">CIC</h3>
+            <p class="brand-card__tagline">Clean • Instant • Compact</p>
+            <ul class="brand-card__keywords">
+              <li>minimal tools</li>
+              <li>tiny utilities</li>
+              <li>fast decisions</li>
+            </ul>
+          </article>
+
+          <article class="brand-card" data-brand="ciconix">
+            <h3 class="brand-card__name">CICONIX</h3>
+            <p class="brand-card__tagline">A system of sharp icons and clear signals.</p>
+            <ul class="brand-card__keywords">
+              <li>design language</li>
+              <li>interface system</li>
+              <li>icon toolkit</li>
+            </ul>
+          </article>
+
+          <article class="brand-card" data-brand="luminar">
+            <h3 class="brand-card__name">LUMINAR</h3>
+            <p class="brand-card__tagline">Soft light. Bold ideas.</p>
+            <ul class="brand-card__keywords">
+              <li>creative studio</li>
+              <li>late-night sessions</li>
+              <li>warm gradients</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="details">
+          <h2 class="details__title">Active brand</h2>
+          <p class="details__label" id="active-brand-label">CIC</p>
+          <p class="details__description" id="active-brand-description">
+            CIC keeps things tiny, quick, and focused. It is the kind of brand
+            that does one thing really well and quietly gets out of the way.
+          </p>
+        </section>
+      </main>
+
+      <footer class="page__footer">
+        <p class="page__footer-text">
+          Built as a small front-end sandbox project. No backend. No framework. Just HTML, CSS, and a touch of vanilla JS.
+        </p>
+      </footer>
+    </div>
+
+    <script src="src/main.js"></script>
+  </body>
+  </html>
+

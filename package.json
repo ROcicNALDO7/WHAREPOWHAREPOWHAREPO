@@ -1,0 +1,17 @@
+{
+  "name": "brand-playground-cic-ciconix-luminar",
+  "version": "1.0.0",
+  "description": "A tiny branding playground site featuring CIC, CICONIX, and LUMINAR. Simple static project for showcasing on GitHub.",
+  "scripts": {
+    "start": "npx serve .",
+    "lint": "echo \"No linters configured\""
+  },
+  "keywords": [
+    "branding",
+    "demo",
+    "static-site"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
